@@ -1,0 +1,44 @@
+{
+  "name": "no-man-codex",
+  "version": "0.1.0",
+  "description": "Codex runner for No Man: create task templates, prepare run workspaces, and guide resumable unattended execution.",
+  "author": {
+    "name": "Liyang",
+    "email": "local@example.invalid",
+    "url": "https://example.invalid/no-man"
+  },
+  "homepage": "https://example.invalid/no-man",
+  "repository": "https://example.invalid/no-man.git",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "unattended",
+    "automation",
+    "agent-workflow"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks.json",
+  "mcpServers": "./.mcp.json",
+  "apps": "./.app.json",
+  "interface": {
+    "displayName": "No Man Codex",
+    "shortDescription": "Prepare and run resumable unattended Codex tasks.",
+    "longDescription": "A Codex-specific workflow for turning a large development goal into a task template, a self-contained .ai-runs workspace, resumable state files, progress reports, and audit prompts. The first version avoids always-on hooks and focuses on explicit prepare/start/resume flows.",
+    "developerName": "Liyang",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write",
+      "Automation"
+    ],
+    "websiteURL": "https://example.invalid/no-man",
+    "privacyPolicyURL": "https://example.invalid/privacy",
+    "termsOfServiceURL": "https://example.invalid/terms",
+    "defaultPrompt": [
+      "开启无人值守模式，先创建任务模板。",
+      "根据这个 SPEC 准备无人值守 run。",
+      "恢复上次无人值守任务。"
+    ],
+    "screenshots": []
+  }
+}
